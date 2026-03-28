@@ -1,0 +1,13 @@
+{
+    "DUT": "4C07_WDMCRYODR",
+    "MIN_VOLTAGE": -4,
+    "MAX_VOLTAGE": 0,
+    "NUM_POINTS": 5,
+    "CURRENT_COMPLIANCE": "2e-3",
+    "HOLD_VOLTAGE": 0,
+    "WL_START": 1297.0,
+    "WL_END": 1302.0,
+    "SCAN_RESOLUTION": 100,
+    "LASER_POWER": 1,
+    "SAVE_DIR": "./data/SwitchPDL 2025-04-11"
+}
