@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 data/
 *.csa
+experiments/heater_bias_gd_sweep_old_dont_use.py
+original_files/
